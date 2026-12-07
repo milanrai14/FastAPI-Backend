@@ -15,3 +15,8 @@ print(greet("Milan"))
 add = lambda a, b: a + b
 
 print(add(10, 20))
+
+#Finding the largest number
+maximum = lambda a, b: a if a > b else b
+
+print(maximum(10, 20))
