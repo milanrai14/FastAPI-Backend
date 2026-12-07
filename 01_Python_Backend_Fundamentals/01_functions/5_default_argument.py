@@ -5,3 +5,12 @@ def greet(name="Guest"):
 
 greet()
 greet("Milan")
+
+
+#Example 2
+def student(name, age=20):
+    print("Name:", name)
+    print("Age:", age)
+
+
+student("Milan")
