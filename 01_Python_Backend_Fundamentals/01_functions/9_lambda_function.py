@@ -10,3 +10,8 @@ print(square(5))
 greet = lambda name: "Hello " + name
 
 print(greet("Milan"))
+
+#two arguments
+add = lambda a, b: a + b
+
+print(add(10, 20))
