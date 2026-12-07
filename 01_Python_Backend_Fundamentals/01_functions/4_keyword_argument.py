@@ -5,3 +5,13 @@ def student(name, age):
 
 
 student(age=20, name="Milan")
+
+
+#Example 2
+def student(name, age, address):
+    print("Name:", name)
+    print("Age:", age)
+    print("Address:", address)
+
+
+student(name="Milan", age=22, address="Nepal")
