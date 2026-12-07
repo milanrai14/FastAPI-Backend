@@ -5,3 +5,11 @@ def add(*numbers):
 
 add(10, 20, 30)
 add(10, 20, 30, 40, 50)
+
+#Example 2
+def student(name, *subjects):
+    print("Student Name:", name)
+    print("Subjects:", subjects)
+
+
+student("Milan", "Python", "SQL", "FastAPI", "Django")
