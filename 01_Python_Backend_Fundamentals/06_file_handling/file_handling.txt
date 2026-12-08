@@ -1,0 +1,10 @@
+File handling in Python is the process of creating, opening, 
+reading, writing, appending, and deleting files using Python code
+
+1. Why do we use file handling?
+1. To create new files.
+2. To read data from files.
+3. To write data into files.
+4. To update existing file content.
+5. To store application data permanently.
+6. To manage text, JSON, CSV, and other file formats.
