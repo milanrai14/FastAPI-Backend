@@ -25,3 +25,22 @@ print("Program continues running...")
 4. except catches any exception.
 5. return wrapper returns the wrapped function.
 """
+
+@handle_exception
+def get_user():
+    return {"name": "Milan"}
+
+@handle_exception
+def calculate():
+    return 100 / 0
+
+@handle_exception
+def read_data():
+    return int("hello")
+
+
+get_user()
+calculate()
+read_data()
+
+print("Application is still running!")
