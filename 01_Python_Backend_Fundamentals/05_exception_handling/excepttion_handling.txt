@@ -1,0 +1,2 @@
+Exception handling in Python is used to detect and handle runtime errors without unexpectedly terminating the program.
+
