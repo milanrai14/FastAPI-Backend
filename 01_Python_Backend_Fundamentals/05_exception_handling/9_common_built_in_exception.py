@@ -13,3 +13,15 @@ try:
 
 except IndexError:
     print("List index does not exist.")
+
+#KeyError
+try:
+    student = {
+        "name": "Milan",
+        "age": 22
+    }
+
+    print(student["address"])
+
+except KeyError:
+    print("Dictionary key not found.")
