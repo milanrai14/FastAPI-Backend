@@ -1,0 +1,16 @@
+A virtual environment is an isolated python environment that allows us to install and manage dependencies separately for each Python project.
+
+In simple words, a virtual environment creates a separate space for your project's Python packages so that they do not interfere with packages installed in other projects.
+
+
+Why do we need a virtual environment
+The main purposes are:
+1. Dependency isolation: Each project has its own packages.
+2. Version management: You can use different package versions in different projects.
+3. Avoid conflicts: Packages from one project do not interfere with another.
+4. Easy collaboration: Developers can share dependency information.
+5. Clean development: Keeps your global Python installation clean.
+
+
+#Command to create a virtual environment
+python -m venv .venv
