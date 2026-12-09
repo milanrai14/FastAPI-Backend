@@ -1,0 +1,3 @@
+asyncio is a built-in Python module that provides infrastructure for writing concurrent code using the async/await syntax.
+
+It provides tools to create tasks, manage coroutines, schedule operations, handle timeouts, and coordinate asynchronous execution.
