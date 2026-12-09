@@ -1,0 +1,1 @@
+Query Parameters are values passed through thr URL after a questin mark(?). They are commonly used for filtering, searching, sorting, and pagination.
