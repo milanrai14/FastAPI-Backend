@@ -1,0 +1,4 @@
+
+Path Parameters are variable included directly in the URL path. They are used ti identify a
+specific resource, such as a user ID, product ID, or order ID. 
+
