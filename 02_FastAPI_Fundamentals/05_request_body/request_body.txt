@@ -1,0 +1,4 @@
+In FastAPI, a Request Body is the data sent by a client to a server through an HTTP
+request. It is commonly used when creating, updating, or submitting resources through API endpoints. 
+
+For example, when a user registers an account, the frontend sends information such as username, email, and password to the FastAPI backend in the request body, usually in JSON format.
