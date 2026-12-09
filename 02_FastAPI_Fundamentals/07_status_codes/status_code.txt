@@ -1,0 +1,5 @@
+HTTP Status Codes are three-digit numerical codes returned by a server to indicate the result of a client's HTTP request.
+
+In FastAPI, status codes communicate whether a request was successful, redirected, invalid, or failed because of a server-side issue.
+
+FastAPI provides status code constants through fastapi.status and allows developers to define response status codes using the status_code parameter or raise HTTP
