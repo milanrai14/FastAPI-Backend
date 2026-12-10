@@ -1,0 +1,8 @@
+CORS (Cross-Origin Resource Sharing) is a browser security mechanism that controls whether a web application running on one origin is allowed to access resources from another origin.
+
+In FastAPI, we use CORSMiddleware to configure which frontend applications are allowed to communicate with our backend API.
+What is an Origin?
+An origin consists of three parts:
+1. Protocol (HTTP or HTTPS)
+2. Domain (hostname or IP address)
+3. Port number
