@@ -1,0 +1,5 @@
+FastAPI automatically generates interactive API documentation using
+the OpenAPI standard. It provides two built-in documentation interfaces:
+1. Swagger UI – Allows developers to explore and test API endpoints directly from the browser.
+2. ReDoc – Provides a clean, structured view of API documentation.
+3. API Metadata – Allows developers to customize API information, such as title, description, version, and contact details.
