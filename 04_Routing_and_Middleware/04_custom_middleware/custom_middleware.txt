@@ -1,0 +1,24 @@
+Middleware is a component that processes HTTP requests and responses before they reach the endpoint or before the response is returned to the client.
+
+Custom middleware allows developers to implement additional processing logic for every request and response.
+
+For example:
+- Request logging.
+- Execution time measurement.
+- Authentication checks.
+- Request tracking.
+- Security-related processing.
+Why do we use Custom Middleware?
+- Monitor incoming API requests.
+- Track API execution time.
+- Log HTTP methods and URLs.
+- Process responses before sending them.
+- Apply common logic across the application.
+Folder structure
+04_custom_middleware/
+│
+├── main.py
+│
+└── middleware/
+    ├── __init__.py
+    └── custom_middleware.py
