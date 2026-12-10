@@ -1,0 +1,27 @@
+Dependencies in FastAPI are reusable functions, classes, or other callables that provide required resources or functionality to API endpoints.
+
+FastAPI provides the Depends() function to declare dependencies.
+
+Dependencies help share common logic between multiple API endpoints without repeating the same code.
+Why do we use Dependencies?
+- Reuse common functions across endpoints.
+- Implement authentication and authorization.
+- Connect to databases.
+- Validate common request information.
+- Manage shared resources.
+- Reduce code duplication.
+
+
+Folder structure
+03_dependencies/
+│
+├── main.py
+│
+├── dependencies/
+│   ├── __init__.py
+│   ├── common.py
+│   └── authentication.py
+│
+└── routers/
+    ├── __init__.py
+    └── user_router.py
