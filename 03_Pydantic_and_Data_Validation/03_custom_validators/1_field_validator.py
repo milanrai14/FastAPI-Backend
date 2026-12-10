@@ -21,3 +21,11 @@ user = User(
         email= "milan@gmail.com"
     )
 print(user)
+
+"""
+- @field_validator("username"): Applies validation to the username field.
+- @classmethod: Defines the validator as a class method.
+- value: Contains the field value.
+- raise ValueError: Raises an error when validation fails.
+- return value.lower(): Converts the username into lowercase.
+"""
