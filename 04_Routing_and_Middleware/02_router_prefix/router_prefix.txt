@@ -1,0 +1,21 @@
+Router Prefix is a common URL path added to all endpoints registered under a particular APIRouter.
+
+It helps avoid repeating the same URL path in multiple endpoint definitions.
+
+For example, instead of writing /users and /users/{user_id} separately with repeated paths, we can define /users as the router prefix.
+Why do we use Router Prefix?
+- Avoid repeated URL paths.
+- Organize related endpoints under a common path.
+- Make API URLs consistent.
+- Support API versioning, such as /api/v1.
+
+Folder structure
+
+02_router_prefix/
+│
+├── main.py
+│
+└── routers/
+    ├── __init__.py
+    ├── user_router.py
+    └── product_router.py
