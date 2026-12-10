@@ -1,0 +1,5 @@
+A Pydantic BaseModel is a Python class inherited from pydantic.BaseModel that defines the structure and data types of an object.
+
+It is used to specify what fields are required, what data types they should contain, and what default values they should have.
+
+Pydantic automatically validates the data when an instance of the model is created.
