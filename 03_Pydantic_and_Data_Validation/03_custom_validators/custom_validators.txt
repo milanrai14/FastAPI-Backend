@@ -1,0 +1,3 @@
+Custom validators are user-defined validation functions used to implement additional validation rules that cannot be handled by standard data types or Field constraints alone.
+
+Pydantic provides @field_validator and @model_validator decorators to create custom validation logic.
