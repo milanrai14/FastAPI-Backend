@@ -1,0 +1,19 @@
+APIRouter is a class provided by FastAPI that allows developers to organize API endpoints into separate modules or files.
+
+Instead of defining all API endpoints in a single main.py file, we can create separate router files for users, products, authentication, and other resources.
+Why do we use API Routers?
+- Organize endpoints into different files.
+- Make applications modular and maintainable.
+- Avoid writing all API logic in one file.
+- Reuse and manage routes easily.
+- Support large-scale backend applications.
+
+Folder structure
+01_api_routers/
+│
+├── main.py
+│
+└── routers/
+    ├── __init__.py
+    ├── user_router.py
+    └── product_router.py
