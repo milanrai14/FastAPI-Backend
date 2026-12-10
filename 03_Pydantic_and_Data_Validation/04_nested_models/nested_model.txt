@@ -1,0 +1,5 @@
+Nested models are Pydantic models that contain other Pydantic models as their fields.
+
+They are used to represent complex and hierarchical data structures where one object contains multiple related objects.
+
+For example, a customer may contain an address, and an order may contain a customer and multiple products.
