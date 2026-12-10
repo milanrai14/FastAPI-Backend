@@ -1,0 +1,3 @@
+Field validation is the process of checking individual fields in a Pydantic model to ensure that their values meet specified requirements.
+
+Pydantic provides the Field() function to define constraints, default values, descriptions, and other metadata for model fields.
