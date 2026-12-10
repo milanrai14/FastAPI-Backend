@@ -19,3 +19,13 @@ def configure_cors(app):
         #Allowed request headers
         allow_headers = ["*"]
     )
+
+
+"""
+Parameter	        Definition
+CORSMiddleware  	FastAPI/Starlette middleware for handling CORS.
+allow_origins	    Specifies which origins are allowed.
+allow_credentials	Allows credentials such as cookies and supported authentication information.
+allow_methods	    Specifies allowed HTTP methods.
+allow_headers	    Specifies which request headers are allowed.
+"""
