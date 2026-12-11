@@ -1,0 +1,6 @@
+SQLAlchemy in Python
+SQLAlchemy is a Python SQL toolkit and Object Relational Mapper (ORM) that allows 
+Python applications to communicate with relational databases such as SQLite, PostgreSQL, and MySQL.
+
+Instead of writing SQL queries for every database operation, SQLAlchemy allows
+ you to work with database tables using Python classes and objects.
