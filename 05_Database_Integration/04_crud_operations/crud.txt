@@ -1,0 +1,3 @@
+CRUD stands for Create, Read, Update, and Delete. It represents the four basic operations performed on database records.
+
+In SQLAlchemy and FastAPI, CRUD operations allow us to manage database records programmatically instead of writing SQL queries manually every time.
