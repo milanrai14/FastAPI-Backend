@@ -1,0 +1,3 @@
+A Database Model is a Python class that represents a database table. It defines the table's columns, data types, primary keys, foreign keys, constraints, indexes, and other configurations.
+
+In SQLAlchemy ORM, we define database models using Python classes that inherit from Base.
