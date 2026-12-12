@@ -101,3 +101,24 @@ def get_db():
         yield db
     finally:
         db.close()
+
+
+#Create Users 
+@app.post("/users/", response_model=UserResponse, status_code=201)
+def create_user(user: UserCreate, db: Session =Depends(get_db)):
+    existing_user = db.scalars(
+        select(User).where(User.email == user.email)
+    )
+
+    if existing_user:
+        raise HTTPException(
+            status_code=400,
+            detail="Email already registered."
+        )
+    new_user = User(**user.model_dump())
+
+    db.add(new_user)
+    db.commit()
+    db.refresh(new_user)
+
+    return new_user
