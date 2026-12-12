@@ -62,3 +62,23 @@ class User(Base):
 Base.metadata.create_all(bind=engine)
 
 
+#Pydantic schema
+
+class UserCreate(BaseModel):
+    name: str
+    email: str
+    age: int
+
+class UserResponse(BaseModel):
+    id: int
+    name: str 
+    email: str
+    age: int
+
+    model_config =ConfigDict(from_attributes=True)
+
+class UserUpdate(BaseModel):
+    name: str | None = None
+    email: str | None = None
+    age: int | None = None
+    
