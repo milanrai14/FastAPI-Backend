@@ -58,3 +58,7 @@ class User(Base):
         nullable=False
     )
 
+#Create database table 
+Base.metadata.create_all(bind=engine)
+
+
