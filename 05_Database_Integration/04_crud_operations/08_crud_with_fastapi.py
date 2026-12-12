@@ -89,3 +89,15 @@ app = FastAPI(
     description="User CRUD operations using FastAPI and SQLAlchemy", 
     version="1.0.0"
 )
+
+#Database Dependency
+"""
+Database Dependency = A mechanism to create, provide, and manage database sessions for API requests.
+"""
+
+def get_db():
+    db =SessionLocal()
+    try:
+        yield db
+    finally:
+        db.close()
