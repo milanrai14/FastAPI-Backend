@@ -1,0 +1,60 @@
+"""
+CRUD with FastAPI refers to implementing Create, Read, Update, and Delete database operations through HTTP API endpoints using FastAPI and SQLAlchemy.
+
+It allows frontend applications, mobile applications, or external clients to communicate with the backend and perform database operations.
+"""
+
+from fastapi import FastAPI, Depends, HTTPException
+from sqlalchemy import String, create_engine, select
+from sqlalchemy.orm import (
+    DeclarativeBase, 
+    Mapped, 
+    mapped_column,
+    Session, 
+    sessionmaker
+)
+
+from pydantic import BaseModel, ConfigDict
+
+#Database connection
+DATABASE_URL="sqlite:///./crud_capstone.db"
+
+engine = create_engine(
+    DATABASE_URL,
+    connect_args={"check_same_thread": False}
+)
+
+SessionLocal = sessionmaker(
+    bind=engine,
+    autoflush=False,
+    expire_on_commit=False
+)
+
+#Base Class
+class Base(DeclarativeBase):
+    pass
+
+#Database Model
+class User(Base): 
+    __tablename__ = "users"
+
+    id: Mapped[int] = mapped_column(
+        primary_key=True, 
+        autoincrement=True
+    )
+
+    name: Mapped[str] = mapped_column(
+        String(100), 
+        nullable=False
+    )
+
+    email: Mapped[str] = mapped_column(
+        String(100),
+        unique=True,
+        nullable=False
+    )
+
+    age: Mapped[int] = mapped_column(
+        nullable=False
+    )
+
