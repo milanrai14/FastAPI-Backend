@@ -122,3 +122,13 @@ def create_user(user: UserCreate, db: Session =Depends(get_db)):
     db.refresh(new_user)
 
     return new_user
+
+#Read all users
+@app.get("/users/", response_model=list[UserResponse])
+def read_users(db: Session = Depends(get_db)):
+
+    statement = select(User)
+
+    users = db.scalars(statement).all()
+
+    return users
