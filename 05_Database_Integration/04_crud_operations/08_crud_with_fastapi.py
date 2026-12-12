@@ -186,3 +186,43 @@ def update_user(
     db.refresh(user)
 
     return user
+
+#Partial Update
+@app.patch("/users/{user_id}", response_model=UserResponse)
+def partial_update_user(
+    user_id: int,
+    user_data: UserUpdate,
+    db: Session = Depends(get_db)
+):
+
+    user = db.get(User, user_id)
+
+    if user is None:
+        raise HTTPException(
+            status_code=404,
+            detail="User not found"
+        )
+
+    update_data = user_data.model_dump(exclude_unset=True)
+
+    if "email" in update_data:
+        existing_user = db.scalar(
+            select(User).where(
+                User.email == update_data["email"],
+                User.id != user_id
+            )
+        )
+
+        if existing_user:
+            raise HTTPException(
+                status_code=409,
+                detail="Email already registered"
+            )
+
+    for key, value in update_data.items():
+        setattr(user, key, value)
+
+    db.commit()
+    db.refresh(user)
+
+    return user
