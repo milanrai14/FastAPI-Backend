@@ -65,3 +65,9 @@ with SessionLocal() as session:
 
     print(user.profile.bio)
     print(profile.user.username)
+
+"""
+A one-to-one relationship is enforced by the unique foreign key constraint.
+uselist=False controls the ORM attribute behavior; it does not independently enforce
+uniqueness.
+"""
