@@ -1,0 +1,10 @@
+In SQLAlchemy, a relationship is used to define how to or more database tables are
+connected to each other.
+
+For example:
+- One user can have one profile.
+- One department can have many employees.
+- Many students can enroll in many courses.
+
+SQLAlchemy provides the relationship() function to establish these connections 
+between Python model classes.
