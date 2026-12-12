@@ -132,3 +132,19 @@ def read_users(db: Session = Depends(get_db)):
     users = db.scalars(statement).all()
 
     return users
+
+#Get user by ID
+
+@app.get("/users/{user_id}", response_model=UserResponse)
+def get_user(user_id: int, db: Session = Depends(get_db)):
+
+    user = db.get(User, user_id)
+
+    if user is None:
+        raise HTTPException(
+            status_code=404,
+            detail="User not found"
+        )
+
+    return user
+
