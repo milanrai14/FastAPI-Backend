@@ -97,3 +97,13 @@ def get_users_paginated(page: int, page_size: int):
 
 if __name__ == "__main__":
     get_users_paginated(page=1, page_size=10)
+
+"""
+Explanation
+1. page specifies which page the user wants.
+2. page_size specifies how many records each page contains.
+3. offset calculates how many records should be skipped.
+4. func.count() calculates the total number of records.
+5. limit() restricts the number of returned records.
+6. order_by() ensures consistent ordering between pages.
+"""
