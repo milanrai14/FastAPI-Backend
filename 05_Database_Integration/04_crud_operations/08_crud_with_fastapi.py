@@ -81,4 +81,11 @@ class UserUpdate(BaseModel):
     name: str | None = None
     email: str | None = None
     age: int | None = None
-    
+
+
+#FastAPI Application
+app = FastAPI(
+    title="CRUD Operations API", 
+    description="User CRUD operations using FastAPI and SQLAlchemy", 
+    version="1.0.0"
+)
