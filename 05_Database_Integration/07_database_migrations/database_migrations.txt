@@ -1,0 +1,14 @@
+Database migration is the process of managing and tracking changes to a 
+database structure (schema) over time.
+
+For example, imagine you initially create a users table with two columns:
+id	username
+1	Milan
+2	Ram
+
+Later, you want to add an email column.
+
+Instead of deleting the existing table and creating it again, you can use database migrations to update the table structure while preserving existing records.
+
+Alembic is a database migration tool for SQLAlchemy. It helps deveopers 
+create, manage, apply, and reverse database schema changes.
