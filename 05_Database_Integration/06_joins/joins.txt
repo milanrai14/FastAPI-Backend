@@ -1,0 +1,2 @@
+A JOIN is a database operation used to combine records from two or more
+tables based on a related column between them. 
