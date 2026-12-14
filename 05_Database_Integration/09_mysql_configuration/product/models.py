@@ -3,8 +3,15 @@ from sqlalchemy import String, DateTime
 from datetime import datetime, timezone
 from db.config import Base
 
-class Product(Base): 
+from sqlalchemy import Integer, String, DateTime, func
+
+class Product(Base):
     __tablename__ = "products"
-    id: Mapped[int] = mapped_column(primary_key=True, autoincrement=True)
-    title: Mapped[str] = mapped_column(String(255), nullable=False)
-    create_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=lambda: datetime.now(timezone.utc))
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    title: Mapped[str] = mapped_column(String(100))
+
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime,
+        server_default=func.now()
+    )
