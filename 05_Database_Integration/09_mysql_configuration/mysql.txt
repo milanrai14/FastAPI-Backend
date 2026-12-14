@@ -1,0 +1,7 @@
+aiomysql = Async + MySQL
+aiomysql = Async + MySQL.
+- Async: Asynchronous programming using async and await.
+- MySQL: Relational database management system.
+- aiomysql: A Python library that connects Python applications to MySQL asynchronously.
+It is useful when building FastAPI applications that handle multiple database requests concurrently.
+
