@@ -15,22 +15,22 @@ from product import models as product_models
 config = context.config
 from decouple import config as env_config
 
-B_USER = config("DB_USER")
-DB_PASS = config("DB_PASS", default="")
-DB_NAME = config("DB_NAME")
-DB_HOST = config("DB_HOST", default="localhost")
-DB_PORT = config("DB_PORT", default=3306, cast=int)
+
 # Interpret the config file for Python logging.
 # This line sets up loggers basically.
 if config.config_file_name is not None:
     fileConfig(config.config_file_name)
 
-DB_USER = config("DB_USER")
-DB_PASS = config("DB_PASS", default="")
-DB_NAME = config("DB_NAME")
-DB_HOST = config("DB_HOST", default="localhost")
-DB_PORT = config("DB_PORT", default=3306, cast=int)
-
+# DB_USER = config("DB_USER")
+# DB_PASS = config("DB_PASS", default="")
+# DB_NAME = config("DB_NAME")
+# DB_HOST = config("DB_HOST", default="localhost")
+# DB_PORT = config("DB_PORT", default=3306, cast=int)
+DB_USER = env_config("DB_USER")
+DB_PASS = env_config("DB_PASS", default= "")
+DB_HOST = env_config("DB_HOST")
+DB_PORT = env_config("DB_PORT")
+DB_NAME = env_config("DB_NAME")
 DATABASE_URL = URL.create(
     drivername="mysql+aiomysql",
     username=DB_USER,
@@ -39,8 +39,11 @@ DATABASE_URL = URL.create(
     port=DB_PORT,
     database=DB_NAME
 )
-
-config.set_main_option('sqlalchemy.url', DATABASE_URL)
+config.set_main_option(
+    "sqlalchemy.url",
+    DATABASE_URL.render_as_string(hide_password=False)
+)
+# config.set_main_option('sqlalchemy.url', DATABASE_URL)
 
 # add your model's MetaData object here
 # for 'autogenerate' support
