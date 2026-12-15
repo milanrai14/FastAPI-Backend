@@ -80,3 +80,6 @@ def dashboard(
         "dashboard": "Authenticated users only"
     }
 
+@app.get("/")
+def home():
+    return {"message": "JWT Authentication API"}
