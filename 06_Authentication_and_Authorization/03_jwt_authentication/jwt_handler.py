@@ -25,3 +25,23 @@ def create_access_token(data: dict):
         algorithm=ALGORITHM
     )
     return token
+
+#Verify and decode JWT
+def verify_access_token(token: str):
+    try:
+        playload = jwt.decode(
+            token, 
+            SECRET_KEY, 
+            algorithms= [ALGORITHM]
+        )
+        return playload
+    except jwt.InvalidTokenError:
+        return None
+
+"""
+- SECRET_KEY: Used to sign and verify the token.
+- ALGORITHM: Defines the signing algorithm.
+- exp: Defines the expiration time.
+- jwt.encode(): Creates a signed token.
+- jwt.decode(): Verifies and decodes the token.
+"""
