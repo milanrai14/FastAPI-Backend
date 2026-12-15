@@ -56,3 +56,15 @@ def login(user: UserLogin):
         "access_token": access_token,
         "token_type": "bearer"
     }
+
+# Get current authenticated user
+@app.get("/users/me")
+def get_profile(
+    current_user: dict = Depends(get_current_user)
+):
+
+    return {
+        "username": current_user["username"],
+        "email": current_user["email"]
+    }
+
