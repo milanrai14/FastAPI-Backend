@@ -1,0 +1,4 @@
+OAuth2 stands for Open Authorization 2.0
+
+It is an authorization framework that allows an application to obtain limited access to 
+protected resources.
