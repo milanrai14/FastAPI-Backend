@@ -9,7 +9,7 @@ ACCESS_TOKEN_EXPIRE_MINUTES = 30
 
 #Generate JWT access token
 def create_access_token(data: dict):
-    to_encode = data.copy()
+    to_encode = data.copy() #Creates a copy of the original dictionary because we need to add aditional infromation to the token without modifying the original dictionary.
 
     expire = datetime.now(timezone.utc) + timedelta(
         minutes=ACCESS_TOKEN_EXPIRE_MINUTES
