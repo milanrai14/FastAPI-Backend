@@ -68,3 +68,15 @@ def get_profile(
         "email": current_user["email"]
     }
 
+
+# Protected endpoint
+@app.get("/dashboard")
+def dashboard(
+    current_user: dict = Depends(get_current_user)
+):
+
+    return {
+        "message": f"Welcome {current_user['username']}",
+        "dashboard": "Authenticated users only"
+    }
+
