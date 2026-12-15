@@ -25,3 +25,34 @@ def register(user: UserCreate):
     return {
         "message": "Registration successful"
     }
+
+#User login 
+@app.post("/login", response_model=Token)
+def login(user: UserLogin):
+    stored_user = users.get(user.email)
+
+    if not stored_user:
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED, 
+            detail="Invalid credentials"
+        )
+
+    if not verify_password(
+        user.password,
+        stored_user["password"]
+    ):
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="Invalid credentials"
+        )
+
+    access_token = create_access_token(
+        data={
+            "sub": stored_user["id"]
+        }
+    )
+
+    return {
+        "access_token": access_token,
+        "token_type": "bearer"
+    }
