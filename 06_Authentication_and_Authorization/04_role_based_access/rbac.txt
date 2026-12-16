@@ -1,0 +1,9 @@
+RBAC stands for Role-Based Access Control.
+It is an authorization mechnaism where access to resources is controlled according to the
+user's assigned Role
+
+For example, consider an e-commerce application:
+- Admin: Can manage users and products.
+- Manager: Can manage products.
+- Employee: Can view products.
+- Customer: Can view and purchase products.
