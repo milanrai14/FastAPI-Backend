@@ -26,7 +26,7 @@ def admin_dashboard(current_user: User = Depends(require_role([UserRole.ADMIN]))
 
 #Admin and Manager
 @app.post("/products")
-def create_product(current_user: User = Depends(require_role[UserRole.ADMIN, UserRole.maketrans])):
+def create_product(current_user: User = Depends(require_role([UserRole.ADMIN, UserRole.MANAGER]))):
     return {
         "message": "Product created successfully", 
         "user": current_user.username
