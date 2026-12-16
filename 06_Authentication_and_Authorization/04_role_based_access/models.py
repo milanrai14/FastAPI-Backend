@@ -8,3 +8,7 @@ class User(BaseModel):
     username: str 
     email: str 
     role: UserRole
+
+"""
+In a real application, this model would be replaced or supplemented with a SQLAlchemy database model.
+"""
