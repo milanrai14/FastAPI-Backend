@@ -1,0 +1,14 @@
+Permission-based access control determines whether a user can perform a particular action on a resource.
+
+For example:
+
+Suppose you have an application with users and products.
+
+A user may have permission to:
+- Create products.
+- Read products.
+- Update products.
+- Delete products.
+- View users.
+- Update users.
+Unlike basic RBAC, this approach allows more detailed access control.
