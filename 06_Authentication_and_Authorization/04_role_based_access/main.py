@@ -23,3 +23,38 @@ def admin_dashboard(current_user: User = Depends(require_role([UserRole.ADMIN]))
         "message": "Welcome to Admin Dashboard", 
         "user": current_user.username
     }
+
+#Admin and Manager
+@app.post("/products")
+def create_product(current_user: User = Depends(require_role[UserRole.ADMIN, UserRole.maketrans])):
+    return {
+        "message": "Product created successfully", 
+        "user": current_user.username
+    }
+
+#Admin, Manager and Employee
+@app.get("/products")
+def get_products(
+    current_user: User = Depends(
+        require_role([
+            UserRole.ADMIN,
+            UserRole.MANAGER,
+            UserRole.EMPLOYEE
+        ])
+    )
+):
+
+    return {
+        "message": "Product list",
+        "products": [
+            "Laptop",
+            "Mobile",
+            "Keyboard"
+        ]
+    }
+
+@app.get("/")
+def home():
+    return {
+        "message": "RBAC API"
+    }
