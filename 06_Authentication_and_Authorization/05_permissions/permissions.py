@@ -16,3 +16,10 @@ class Permissio(str, Enum):
     PRODUCT_UPDATE = "product:update"
 
     PRODUCT_DELETE = "product:delete"
+
+"""
+Why use permission strings?
+
+They provide a consistent naming convention:
+resource:action
+"""
