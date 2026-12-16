@@ -48,3 +48,14 @@ def get_current_user(credentials: HTTPAuthorizationCredentials =Depends(security
         )
 
     return user 
+
+#Checks user's role 
+def require_role(required_roles: list[UserRole]):
+    def role_checker(current_user: User = Depends(get_current_user)):
+        if current_user.role not in require_role:
+            raise HTTPException(
+                status_code=status.HTTP_403_FORBIDDEN,
+                detail="You do not have permission to access this resource"
+            )
+        return current_user
+    return role_checker
