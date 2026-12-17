@@ -1,0 +1,11 @@
+Dependency Injection is a design pattern in which a function or class recieves the
+resources or services it needs from an external source instead of creating them itself.
+
+In FastAPI, dependencies are reusable functionor classes that provide data, services, or 
+functionalit to API endpoints.
+
+Example: Suppose multiple API endpoints need to verify whether a user is authenticated. 
+Instead of writing authentication logic in every endpoint, we create one dependency 
+function and reuse it.
+
+FastAPI provides Depends() to implement dependency injection.
