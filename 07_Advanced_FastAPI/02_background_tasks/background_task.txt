@@ -1,0 +1,5 @@
+A Background Task in FastAPI is a task that runs after the server has retured a response
+to the client.
+
+It allows the application to perform addtional operations without making the client wait
+for those operations to finish
