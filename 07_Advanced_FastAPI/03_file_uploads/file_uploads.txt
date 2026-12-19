@@ -1,0 +1,17 @@
+File Upload is a functionality that allows clients to send files from their device to a 
+backend server through an HTTP request.
+
+For example:
+- Uploading a profile picture.
+- Uploading PDF documents.
+- Uploading multiple images.
+- Uploading certificates.
+- Updating an existing document.
+FastAPI provides two important classes for file uploads:
+
+
+Why use UploadFile instead of bytes?
+- UploadFile uses a spooled temporary file, making it more suitable for larger files.
+- It provides file metadata, such as filename and content type.
+- It supports asynchronous methods such as read(), write(), and seek().
+Important: File uploads generally use multipart/form-data encoding. You need python-multipart installed.
