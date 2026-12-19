@@ -1,0 +1,1 @@
+In a traditional synchronous database, the application waits until a database operation finishes before moving to the next task. In asynchronous database operations, the application can handle other tasks while waiting for the database response.
