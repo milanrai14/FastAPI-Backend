@@ -22,7 +22,7 @@ async def lifespan(app: FastAPI):
     print("Application is shutting down...")
     print("Lifespan cleanup completed")
 
-app = FastAPI(lifespan=lifespan)
+app = FastAPI(lifespan=lifespan) #Register Lifespan
 
 
 @app.get("/")
