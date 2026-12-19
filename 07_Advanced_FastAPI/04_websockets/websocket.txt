@@ -1,0 +1,26 @@
+WebSocket is a communication protocol that allows a client and server to establish a
+persistent, two way communication connection.
+
+Unlike traditional HTTP requests, where the client sends a request and the server returns a 
+response, WebSocket allows both client and server to send messages continuously
+through the same connection.
+
+For example:
+- Real-time chat applications.
+- Live notifications.
+- Online gaming.
+- Live stock price updates.
+- Real-time dashboards.
+- Collaborative applications
+
+HTTP vs WebSocket
+
+HTTP	                                    WebSocket
+Request-response communication	    Two-way communication
+Usually separate requests	        Persistent connection
+Server responds to client requests	Server can send messages anytime
+Suitable for normal APIs	        Suitable for real-time applications
+Uses HTTP/HTTPS	                    Uses WS/WSS
+
+- ws:// – WebSocket connection without TLS.
+- wss:// – Secure WebSocket connection using TLS.
