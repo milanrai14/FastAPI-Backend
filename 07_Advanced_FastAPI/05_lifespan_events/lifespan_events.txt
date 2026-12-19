@@ -1,0 +1,12 @@
+In FastAPI, lifespan events are used to execute specific tasks when an application starts
+and when it shut down.
+
+For example:
+-Esablishing database connections when the application
+- Loading machine learning models into memory
+- Initializing application resources.
+- Closing database connection when the application shuts down
+- Releasing resources to prevent memory leaks
+
+FastAPI provides a modern lifespan context manager to manage application startup 
+and shutdown operations.
