@@ -37,3 +37,10 @@ async def websocket_disconnect(websocket: WebSocket):
     except WebSocketDisconnect:
 
         print("Client disconnected successfully")
+
+"""
+Why do we need WebSocketDisconnect?
+Without proper exception handling, a disconnected client can interrupt the execution of the WebSocket endpoint and produce an unhandled exception.
+
+Using WebSocketDisconnect allows the server to handle connection closure gracefully.
+"""
