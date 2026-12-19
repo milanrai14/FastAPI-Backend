@@ -15,3 +15,29 @@ Why use UploadFile instead of bytes?
 - It provides file metadata, such as filename and content type.
 - It supports asynchronous methods such as read(), write(), and seek().
 Important: File uploads generally use multipart/form-data encoding. You need python-multipart installed.
+
+
+File:
+File is a function used ti receive uploaded file data as bytes. It reads the 
+uploaded file content into memory.
+
+function:
+1. Receives file content as bytes
+2. Loads the entire file into memory
+3. Suitable for small files.
+4. We can directly access the file's binary content.
+
+UploadFile: 
+UploadFile is a class provided by FastAPI that represents an uploaded file. It
+provides file metadata and a file-like object to read, write, and manage uploaded files.
+
+
+File Upload Lifecycle
+step 1: Receive file
+=> UploadFile = File()
+step 2: file.read()
+=> await file.read()
+step 3: Write and save
+=> file_path.write_bytes(content)
+step 4: Close File
+=> await file.Close()
